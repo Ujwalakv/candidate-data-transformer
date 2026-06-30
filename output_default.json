@@ -1,0 +1,206 @@
+[
+  {
+    "candidate_id": "cand_0001",
+    "full_name": "The Octocat",
+    "emails": [
+      "octocat@example.com"
+    ],
+    "phones": [
+      "+919876543210"
+    ],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": "San Francisco"
+    },
+    "links": {
+      "linkedin": null,
+      "github": "https://github.com/octocat",
+      "portfolio": null,
+      "other": []
+    },
+    "headline": null,
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "html",
+        "confidence": 0.55,
+        "sources": [
+          "github:octocat"
+        ]
+      },
+      {
+        "name": "css",
+        "confidence": 0.55,
+        "sources": [
+          "github:octocat"
+        ]
+      },
+      {
+        "name": "ruby",
+        "confidence": 0.55,
+        "sources": [
+          "github:octocat"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "GitHub Inc",
+        "title": "Engineer",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "recruiter_csv",
+        "method": "highest_confidence"
+      },
+      {
+        "field": "emails[0]",
+        "source": "recruiter_csv",
+        "method": "union"
+      },
+      {
+        "field": "phones[0]",
+        "source": "recruiter_csv",
+        "method": "union_normalized_e164"
+      },
+      {
+        "field": "location",
+        "source": "github:octocat",
+        "method": "highest_confidence"
+      },
+      {
+        "field": "links.github",
+        "source": "github:octocat",
+        "method": "first_found"
+      },
+      {
+        "field": "skills[html]",
+        "source": "github:octocat",
+        "method": "union_corroborated"
+      },
+      {
+        "field": "skills[css]",
+        "source": "github:octocat",
+        "method": "union_corroborated"
+      },
+      {
+        "field": "skills[ruby]",
+        "source": "github:octocat",
+        "method": "union_corroborated"
+      },
+      {
+        "field": "experience[0]",
+        "source": "recruiter_csv",
+        "method": "concat_dedup"
+      }
+    ],
+    "overall_confidence": 0.7
+  },
+  {
+    "candidate_id": "cand_0002",
+    "full_name": "Jane Doe",
+    "emails": [
+      "jane.doe@example.com"
+    ],
+    "phones": [
+      "+14155550100"
+    ],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": null,
+    "years_experience": null,
+    "skills": [],
+    "experience": [
+      {
+        "company": "Acme Corp",
+        "title": "Senior Backend Engineer",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "recruiter_csv",
+        "method": "highest_confidence"
+      },
+      {
+        "field": "emails[0]",
+        "source": "recruiter_csv",
+        "method": "union"
+      },
+      {
+        "field": "phones[0]",
+        "source": "recruiter_csv",
+        "method": "union_normalized_e164"
+      },
+      {
+        "field": "experience[0]",
+        "source": "recruiter_csv",
+        "method": "concat_dedup"
+      }
+    ],
+    "overall_confidence": 0.85
+  },
+  {
+    "candidate_id": "cand_0003",
+    "full_name": "Bad Row Co",
+    "emails": [],
+    "phones": [],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": null,
+    "years_experience": null,
+    "skills": [],
+    "experience": [
+      {
+        "company": "SomeCo",
+        "title": "SomeTitle",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "recruiter_csv",
+        "method": "highest_confidence"
+      },
+      {
+        "field": "experience[0]",
+        "source": "recruiter_csv",
+        "method": "concat_dedup"
+      }
+    ],
+    "overall_confidence": 0.85
+  }
+]

@@ -1,0 +1,5 @@
+name,email,phone,current_company,title
+The Octocat,octocat@example.com,9876543210,GitHub Inc,Engineer
+Jane Doe,jane.doe@example.com,+1-415-555-0100,Acme Corp,Senior Backend Engineer
+,,,,
+Bad Row Co,not-an-email,abc,SomeCo,SomeTitle
